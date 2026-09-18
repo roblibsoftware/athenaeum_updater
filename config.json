@@ -4,7 +4,7 @@
     "Edit the three values: host, live, files."
   ],
 
-  "host": "database.kings.school.nz",
+  "host": "database.ararimu.high.nz",
   "_comment_host": [
     "EXACT host name on the FileMaker Server SSL certificate.",
     "Not 'localhost' or an IP - the server only completes a TLS",

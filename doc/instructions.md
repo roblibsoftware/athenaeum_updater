@@ -28,9 +28,10 @@ Migration, and redeploys the updated file to the FileMaker Server.
 Run these tools on the machine that hosts (or can reach) FileMaker Server.
 The following must be installed and available:
 
-- **Windows 10 or later** with **Windows PowerShell 5.1** (the bundled scripts assume this).
+- **Windows 11 or later** with **Windows PowerShell 5.1** (the bundled scripts assume this).
 - **PowerShell native networking** - `download_clone.cmd` downloads the clone with `Invoke-WebRequest` and unzips it with `Expand-Archive`. No curl or 7-Zip is required.
 - **FMDataMigration** - the FileMaker Data Migration command-line tool, on the `PATH`.
+  - _note that FileMaker Server installer will add itself to the path, so when installed on the same machine, this is all set up_
 - **FileMaker Server Admin API (v2)** reachable over HTTPS on the configured host.
 - A FileMaker Server **admin account** (used to close/open databases via the Admin API).
 
@@ -52,7 +53,7 @@ every tool aborts with a clear error (there are no built-in defaults).
 
 ```json
 {
-  "host": "database.kings.school.nz",
+  "host": "database.ararimu.high.nz",
   "live": "C:/Program Files/FileMaker/FileMaker Server/Data/Databases",
   "files": [
     "athenaeum"
