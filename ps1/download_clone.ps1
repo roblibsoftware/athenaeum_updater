@@ -1,5 +1,5 @@
 param(
-    [string]$DownloadUrl = "https://librarysoftware.co.nz/download/up/athenaeum_clone.fmp12.zip",
+    [string]$DownloadUrl = "https://librarysoftware.co.nz/downloads/up/athenaeum_clone.fmp12.zip",
     [string]$CloneFile = "athenaeum_clone.fmp12"
 )
 

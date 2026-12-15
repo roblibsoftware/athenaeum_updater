@@ -11,8 +11,8 @@ for /F "delims=" %%A in ('powershell -NoProfile -Command "[char]27"') do set "ES
 rem Display version information
 echo.
 echo %ESC%[106;30m========================================%ESC%[0m
-echo %ESC%[106;30mFileMaker Database Update Tools v4.2.1%ESC%[0m
-echo %ESC%[106;30mBuild: 2026-07-21%ESC%[0m
+echo %ESC%[106;30mFileMaker Database Update Tools v4.2.2%ESC%[0m
+echo %ESC%[106;30mBuild: 2026-12-15%ESC%[0m
 echo %ESC%[106;30m========================================%ESC%[0m
 echo.
 

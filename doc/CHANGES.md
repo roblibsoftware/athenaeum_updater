@@ -180,6 +180,11 @@ rem exit /b %ERRORLEVEL%
 
 ## Version History
 
+- **2026-12-15:** Correct clone download address (v4.2.2)
+  - `ps1/download_clone.ps1` now downloads the clone from
+    `https://librarysoftware.co.nz/downloads/up/athenaeum_clone.fmp12.zip`.
+    The old `/download/up/` address still answers but serves an old build,
+    so earlier versions were migrating into an out-of-date clone.
 - **2026-07-21:** Migration summary output (v4.2.1)
   - Replaced the post-migration `findstr "error not invalid"` dump (which
     printed in alarming red even on a clean run) with a concise summary that
